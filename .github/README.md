@@ -31,14 +31,14 @@
 
 ## 📥 下载
 
-**版本：v0.5.2 · Windows x64**
+**版本：v0.6.0（R3） · Windows x64**
 
-本版缩短安装包内目录，改善 Windows 深目录解压兼容性；求职业务功能保持不变。
+新版更新了岗位工作台和投递确认列表，并修复招聘人姓名位于可视区域外时的识别问题。
 
 | 安装包 | 适用情况 | 下载 |
 | --- | --- | --- |
-| 含浏览器版（推荐） | 自带 Chromium，适合首次使用 | [下载含浏览器版](https://github.com/Muhah99/boss-jobmate/releases/download/v0.5.2/boss-jobmate-v0.5.2-with-chromium.zip) |
-| 不含浏览器版 | 已安装 Chrome，下载体积更小 | [下载不含浏览器版](https://github.com/Muhah99/boss-jobmate/releases/download/v0.5.2/boss-jobmate-v0.5.2-without-chromium.zip) |
+| 含浏览器版（推荐） | 自带 Chromium，适合首次使用 | [下载含浏览器版](https://github.com/Muhah99/boss-jobmate/releases/download/v0.6.0/boss-jobmate-v0.6.0-r3-with-chromium.zip) |
+| 不含浏览器版 | 已安装 Chrome，下载体积更小 | [下载不含浏览器版](https://github.com/Muhah99/boss-jobmate/releases/download/v0.6.0/boss-jobmate-v0.6.0-r3-without-chromium.zip) |
 
 选择一个版本，完整解压到新的可写目录；含浏览器版进入 `BJC`、不含版进入 `BJM`，再运行其中的 `boss-jobmate.exe`，按初始化引导完成配置。请先停止旧安装并备份其 `data/`，不要直接覆盖正在运行的目录。
 
@@ -46,21 +46,21 @@
 
 含浏览器版附带 Chromium 158.0.8111.0 开发快照；不含浏览器版的 BOSS 操作使用本机已安装的 Chrome。两包使用同一套应用。
 
-[版本说明](https://github.com/Muhah99/boss-jobmate/releases/tag/v0.5.2) · [历史版本](https://github.com/Muhah99/boss-jobmate/releases) · [完整使用说明](../README.md)
+[版本说明](https://github.com/Muhah99/boss-jobmate/releases/tag/v0.6.0) · [历史版本](https://github.com/Muhah99/boss-jobmate/releases) · [完整使用说明](../README.md)
 
 ### 源码与构建
 
-需要修改程序或自行构建，可阅读 [构建说明](../BUILD.md)。源码包含应用代码和必要构建材料，第三方运行组件按说明另外准备。Releases 中自动生成的 `Source code` 是仓库快照；直接使用软件请下载上方安装包。
+需要修改程序或自行构建，可阅读 [构建说明](../BUILD.md)。仓库目前保留 v0.5.2 的公开源码，v0.6.0 R3 请使用上方 Windows 安装包。Releases 中自动生成的 `Source code` 是仓库快照；直接使用软件请下载上方安装包。
 
 ## 🖼️ 项目截图
 
 以下展示职伴的主要使用流程。三张职伴界面图使用虚构示例数据；两张浏览器操作截图已替换个人及公司信息。实际界面以发布版本为准。
 
-### 1. 创建岗位任务
+### 1. 岗位工作台
 
 选择求职期望，设置筛选条件与通勤要求，查看自动处理进度。
 
-![岗位任务：筛选条件、通勤设置与处理进度（示例界面）](../01-job-task.jpg)
+![岗位工作台，示例数据运营 · 上海（虚构示例）](../01-workbench-example-direction.png)
 
 #### 自动读取岗位的工作画面
 
@@ -75,17 +75,17 @@
 ![浏览器读取职位详情（脱敏截图）](../05-browser-job-detail.png)
 
 
-### 2. 审阅岗位与沟通内容
+### 2. 投递确认列表
 
-查看岗位匹配依据、通勤结果和生成的打招呼消息，审核后再确认投递。
+在投递前查看本批次的岗位和打招呼消息，确认后开始投递。
 
-![投递前审阅：岗位依据、通勤与消息内容（示例界面）](../02-job-review.jpg)
+![两个虚构岗位等待确认投递](../04-delivery-confirmation.png)
 
-### 3. 查看投递状态
+### 3. 全部投递成功
 
-集中查看投递状态与沟通内容。图中以产品、开发、运营和数据分析四类岗位为例，展开展示结合岗位特点编写的消息。
+投递结束后，在同一批次查看两个岗位的投递结果。
 
-![岗位投递：投递状态与沟通记录（示例界面）](../03-job-delivery.jpg)
+![同一批两个岗位均已投递成功（虚构示例）](../05-delivery-success.png)
 
 ## 🛠️ 使用说明
 
