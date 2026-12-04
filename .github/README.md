@@ -31,14 +31,14 @@
 
 ## 📥 下载
 
-**版本：v0.6.0（R5） · Windows x64**
+**版本：v0.6.0（R6） · Windows x64**
 
-R5 可将勾选的岗位先放到「待投递」，也可直接发起投递。岗位详情可查看实际使用的通勤起点、时长和分级。
+R6 修复了 DeepSeek 返回额外字段时个人介绍审核失败的问题。条目校验失败会自动回修一次，仍失败时会保留草稿，可在原任务重试。
 
 | 安装包 | 适用情况 | 下载 |
 | --- | --- | --- |
-| 含浏览器版（推荐） | 自带 Chromium，适合首次使用 | [下载含浏览器版](https://github.com/Muhah99/boss-jobmate/releases/download/v0.6.0/boss-jobmate-v0.6.0-r5-with-chromium.zip) |
-| 不含浏览器版 | 已安装 Chrome，下载体积更小 | [下载不含浏览器版](https://github.com/Muhah99/boss-jobmate/releases/download/v0.6.0/boss-jobmate-v0.6.0-r5-without-chromium.zip) |
+| 含浏览器版（推荐） | 自带 Chromium，适合首次使用 | [下载含浏览器版](https://github.com/Muhah99/boss-jobmate/releases/download/v0.6.0/boss-jobmate-v0.6.0-r6-with-chromium.zip) |
+| 不含浏览器版 | 已安装 Chrome，下载体积更小 | [下载不含浏览器版](https://github.com/Muhah99/boss-jobmate/releases/download/v0.6.0/boss-jobmate-v0.6.0-r6-without-chromium.zip) |
 
 选择一个版本，完整解压到新的可写目录；含浏览器版进入 `BJC`、不含版进入 `BJM`，再运行其中的 `boss-jobmate.exe`，按初始化引导完成配置。请先停止旧安装并备份其 `data/`，不要直接覆盖正在运行的目录。
 
@@ -50,7 +50,7 @@ R5 可将勾选的岗位先放到「待投递」，也可直接发起投递。�
 
 ### 源码与构建
 
-需要修改程序或自行构建，可阅读 [构建说明](../BUILD.md)。仓库目前保留 v0.5.2 的公开源码，v0.6.0 R5 请使用上方 Windows 安装包。Releases 中自动生成的 `Source code` 是仓库快照；直接使用软件请下载上方安装包。
+需要修改程序或自行构建，可阅读 [构建说明](../BUILD.md)。仓库目前保留 v0.5.2 的公开源码，v0.6.0 R6 请使用上方 Windows 安装包。Releases 中自动生成的 `Source code` 是仓库快照；直接使用软件请下载上方安装包。
 
 ## 🖼️ 项目截图
 
